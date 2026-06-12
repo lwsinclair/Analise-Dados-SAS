@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_by_group_accumulation",
+  "source_file": "By Ex5.sas",
+  "source_blob_sha": "f4dfbf65959388d2b32c04a0065c49cd855cc9f2",
+  "source_commit": "4544421076446072bc19d849ad8f98ea2b8ad448",
+  "tier": "real_data",
+  "notes": "Sales analysis with group and department running totals using BY-group processing; cgdexcel LIBNAME replaced with work datasets via inline DATALINES; 10 products and 14 sales transactions sampled"
+}

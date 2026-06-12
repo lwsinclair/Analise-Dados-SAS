@@ -1,0 +1,18 @@
+                                                      Exercicio 5                                                       
+
+  Obs  CODDEPTO  CODGRUPO   DATAVENDA             DESCRICAO  QTDEVENDIDA  PRECOUNITARIO  TOTALVENDAS  ACUMULADOGRUPO  ACUMULADODEPTO
+    1  D001      G001      01/03/2021  Notebook_15pol                  2           3500         7000            7000            7000
+    2  D001      G001      05/03/2021  Notebook_15pol                  1           3500         3500           10500           10500
+    3  D001      G001      02/03/2021  Mouse_Wireless                 10           89.9          899           11399           11399
+    4  D001      G001      08/03/2021  Mouse_Wireless                  5           89.9        449.5         11848.5         11848.5
+    5  D001      G001      03/03/2021  Teclado_USB                     4            120          480         12328.5         12328.5
+    6  D001      G001      10/03/2021  Teclado_USB                     3            120          360         12688.5         12688.5
+    7  D001      G002      04/03/2021  Monitor_24pol                   1           1200         1200            1200         13888.5
+    8  D001      G002      06/03/2021  Impressora_Laser                2            890         1780            2980         15668.5
+    9  D002      G003      07/03/2021  Cadeira_Escritorio              3            750         2250            2250            2250
+   10  D002      G003      09/03/2021  Mesa_Escritorio                 1           1100         1100            3350            3350
+   11  D002      G003      11/03/2021  Armario_Escritorio              2            950         1900            5250            5250
+   12  D002      G004      12/03/2021  Caneta_Esferografica           50            3.5          175             175            5425
+   13  D002      G004      13/03/2021  Resma_Papel_A4                 20             25          500             675            5925
+   14  D002      G004      14/03/2021  Resma_Papel_A4                 15             25          375            1050            6300
+

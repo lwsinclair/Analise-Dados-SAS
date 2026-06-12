@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-06-12T10:30:00Z",
+  "_captured_run_id": "r_019ebb60dc1d7ef3a1b55580997bee46",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.produtos (10 rows, 5 columns).",
+    "NOTE: Wrote work.vendas (14 rows, 4 columns).",
+    "NOTE: Wrote work.grouptable (14 rows, 7 columns).",
+    "NOTE: Wrote TesteTable (14 rows, 9 columns).",
+    "NOTE: PROC PRINT completed: 14 observations printed, 9 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
